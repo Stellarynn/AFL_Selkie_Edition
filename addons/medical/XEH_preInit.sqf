@@ -11,3 +11,5 @@ PREP_RECOMPILE_END;
 
 ADDON = true;
 
+GVAR(ammoCache) = createHashMap;
+GVAR(armourCache) = createHashMap;

@@ -42,12 +42,13 @@ class CfgAmmo {
 		deflectionSlowDown = 10;
 		explosionEffectsRadius = 1.5;
 		hit = 50;
-		indirectHit = 3;
-		indirectHitRange = 3;
+		indirectHit = 10;
+		indirectHitRange = 2;
 		craterShape = "\OPTRE_FC_Weapons\Data\plasma_crater_purple.p3d";
 		model = "\OPTRE_FC_Weapons\data\bolt_purple.p3d";
 		explosionEffects = "ImpactPlasmaExpPink";
 		CraterWaterEffects = "ImpactEffectsWaterExplosion";
+		ACE_damageType = "AOR_BlamiteExplosive";
 	};
 
 

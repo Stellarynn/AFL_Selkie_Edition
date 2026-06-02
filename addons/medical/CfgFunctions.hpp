@@ -9,6 +9,18 @@ class CfgFunctions {
             };
         };
     };
+	class Overwrite_medical_damage {
+		tag = "ace_medical_damage";
+
+		class ACE_Medical_Damage {
+			class woundsHandlerArmorPenetration {
+				file = QPATHTOF(functions\fnc_woundsHandlerArmorPenetration.sqf);
+			};
+			class getAmmoData {
+				file = QPATHTOF(functions\fnc_getAmmoData.sqf);
+			};
+		};
+	};
 
     class Overwrite_Pharma {
         tag = "kat_pharma";

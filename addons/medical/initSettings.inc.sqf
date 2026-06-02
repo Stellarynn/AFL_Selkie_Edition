@@ -113,3 +113,58 @@
     [0.05, 10.00, 1.00, 2, false],
     1
 ] call CFUNC(addSetting);
+
+
+[
+    QGVAR(selkieArmourPenetration),
+    "CHECKBOX",
+    ["Toggle Selkie Armour Penetration", "Advanced armour penetration that factors in the full armour and ammo values."],
+    ["Selkie Enhancements", "Armour Enhancements"],
+    [true],
+    1
+] call CFUNC(addSetting);
+
+[
+    QGVAR(damageScalingFactor),
+    "SLIDER",
+    ["Damage Scaling Factor", "Scales damage to an expected amount for vanilla. Starts at 10. Small adjustments will have a big impact."],
+    ["Selkie Enhancements", "Armour Enhancements"],
+    [1.0,100.0,10.0,1,false],
+    1
+] call CFUNC(addSetting);
+
+[
+    QGVAR(smallBlamiteCombineAmount),
+    "SLIDER",
+    ["Small Blamite Supercombine Amount", "The amount that a small blamite wound contributes towards a supercombine."],
+    ["Selkie Enhancements", "Supercombine"],
+    [1,30,2,0,false],
+    1
+] call CFUNC(addSetting);
+
+[
+    QGVAR(mediumBlamiteCombineAmount),
+    "SLIDER",
+    ["Medium Blamite Supercombine Amount", "The amount that a medium blamite wound contributes towards a supercombine."],
+    ["Selkie Enhancements", "Supercombine"],
+    [1,30,3,0,false],
+    1
+] call CFUNC(addSetting);
+
+[
+    QGVAR(largeBlamiteCombineAmount),
+    "SLIDER",
+    ["Large Blamite Supercombine Amount", "The amount that a Large blamite wound contributes towards a supercombine."],
+    ["Selkie Enhancements", "Supercombine"],
+    [1,30,5,0,false],
+    1
+] call CFUNC(addSetting);
+
+[
+    QGVAR(blamiteSupercombineThreshold),
+    "SLIDER",
+    ["Blamite Supercombine Threshold", "How many wounds need to be combined to cause a supercombine."],
+    ["Selkie Enhancements", "Supercombine"],
+    [1,50,10,0,false],
+    1
+] call CFUNC(addSetting);
