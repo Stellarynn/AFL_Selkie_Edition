@@ -26,3 +26,5 @@
 [] call FUNC(setConsumeFluidHash);
 
 ACE_player call afl_medical_fnc_anemiaStateMachine;
+
+

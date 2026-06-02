@@ -1,8 +1,8 @@
 #include "..\script_component.hpp"
 
 /*
- * Author: Stellarynn, LinkIsGrim
- * Custom wounds handler for blamite and armor penetration. Calculates damage based on round material penetration and unit armor
+ * Author: Stellarynn
+ * Custom wounds handler for blamite hits, in order to trigger a supercombine when the threshold is reached
  *
  * Arguments:
  * 0: Unit that was hit <OBJECT>
@@ -24,15 +24,6 @@
 
 params ["_unit", "_allDamages", "_typeOfDamage", "_ammo"];
 
-#define BLAMITE_LARGE 5
-#define BLAMITE_MEDIUM 3
-#define BLAMITE_SMALL 1
-
-// This gets close to vanilla values on FMJ ammo
-#define DAMAGE_SCALING_FACTOR 10
-#define UNSCALED_BASE_ARMOR 2
-
-
 private _blamiteTotal = 0;
 {
 	{
@@ -45,13 +36,13 @@ private _blamiteTotal = 0;
 			private _category = _woundClassID % 10;
 			switch _category do {
 				case 2 : {
-					_blamiteTotal = _blamiteTotal + BLAMITE_LARGE * _amountOf;
+					_blamiteTotal = _blamiteTotal + GVAR(largeBlamiteCombineAmount) * _amountOf;
 				};
 				case 1 : {
-					_blamiteTotal = _blamiteTotal + BLAMITE_MEDIUM * _amountOf;
+					_blamiteTotal = _blamiteTotal + GVAR(mediumBlamiteCombineAmount) * _amountOf;
 				};
 				case default {
-					_blamiteTotal = _blamiteTotal + BLAMITE_SMALL * _amountOf;
+					_blamiteTotal = _blamiteTotal + GVAR(smallBlamiteCombineAmount) * _amountOf;
 				};
 			};
 		};
@@ -60,7 +51,7 @@ private _blamiteTotal = 0;
 
 
 
-if (_blamiteTotal > 10) then {
+if (_blamiteTotal > GVAR(blamiteSupercombineThreshold)) then {
 	private _wounds = GET_OPEN_WOUNDS(_unit);
 	{
 		private _part = _wounds get _x;

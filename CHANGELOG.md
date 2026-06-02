@@ -7,6 +7,55 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [v0.10.5] - 26/05/2025
+
+### Added
+ - Damage sets for AoR blue plasma, to allow for lower tier burns
+
+## [v0.10.4] - 09/05/2025
+
+### Changed
+ - Spike wounds damage multiplier turned down from 1.3 to 0.7
+
+## [v0.10.3] - 21/04/2025
+
+### Fixed
+ - Removed debug text
+
+## [v0.10.2] - 21/04/2025
+
+### Added
+ - Settings for the control of supercombines
+ - AOR_BlamiteExplosion damage type added to supercombine
+
+### Changed
+ - Reworked the values of AoR_PinkPlasma to ensure the lethality of the beam rifle
+ - Lessened the damage done by short falls
+
+### Fixed
+ - Changed an EGVAR call to ACEGVAR to get the correct variable
+
+## [v0.10.1] - 18/04/2025
+
+### Fixed
+ - Incorrect variable macro
+
+## [v0.10.0] - 18/04/2025
+
+### Added
+ - PROPER Armour Penetration mechanics
+	- Armour information is now pulled from the unit that is hit. What, you thought ACE would do that already?
+	- Bullet information is pulled from the bullet, but now does not feature any approximation
+	- Penetration calculations that are based on sensible values. This may be replaced with a more sim-y calculation later on, but I'm working with limited information
+	- All body parts are now properly protected by armour. What, you thought ACE did that already?
+	- For the most part weapons should function similar to before, but with a few of the edge cases smoothed out (and likely new quirks added). Tweaking will continue.
+	- This functionality will be the foundation to armour melting! There are some logistics to work out or else this update would probably be delayed to get both in, but that's an incoming feature
+
+### Changed
+ - In order to facilitate the above, the correct wound handler was added to plasma weapons
+ - Supercombine indirect hit damage increased from 3 to 10
+ - Supercombine indirect hit range decreased from 3 to 2
+
 ## [v0.9.6] - 07/04/2025
 
 ### Fixed
