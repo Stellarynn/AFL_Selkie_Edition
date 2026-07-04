@@ -114,6 +114,14 @@
     1
 ] call CFUNC(addSetting);
 
+[
+    QGVAR(patDownIntensity),
+    "SLIDER",
+    ["Fire Pat Down Strength", "Value that fire intensity is multiplied by after a pat down action. Lower is a greater reduction."],
+    [LLSTRING(Setting_Category), "Fire"],
+    [0.00, 0.99, 0.8, 2, false],
+    1
+] call CFUNC(addSetting);
 
 [
     QGVAR(selkieArmourPenetration),
@@ -166,5 +174,14 @@
     ["Blamite Supercombine Threshold", "How many wounds need to be combined to cause a supercombine."],
     ["Selkie Enhancements", "Supercombine"],
     [1,50,10,0,false],
+    1
+] call CFUNC(addSetting);
+
+[
+    QGVAR(adrenalineRushTime),
+    "SLIDER",
+    ["Uncon Delay After Wakeup","How long after waking up before the next time the player can go unconscious."],
+    ["Selkie Enhancements", "Adrenaline Rush"],
+    [1,30,8,0,false],
     1
 ] call CFUNC(addSetting);

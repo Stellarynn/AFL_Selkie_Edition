@@ -67,6 +67,24 @@ class CfgAmmo {
     };
 };
 
+class CfgWeapons {
+	class ACE_ItemCore;
+	class CBA_MiscItem_ItemInfo;
+	class selkie_fireFoam: ACE_ItemCore {
+        scope = 2;
+        author = "Stellarynn";
+        model = "\OPTRE_Weapons\items\Biofoam.p3d";
+        picture = "\OPTRE_weapons\items\icons\biofoam.paa";
+        displayName = "Firefoam";
+        descriptionShort = "Fire extinguishing foam canister";
+        descriptionUse = "Pressurized foam used to rapidly smother and extinguish small fires";
+        ACE_isMedicalItem = 1;
+        class ItemInfo: CBA_MiscItem_ItemInfo {
+            mass = 2;
+        };
+    };
+};
+
 #include "CfgFunctions.hpp"
 #include "CfgEventHandlers.hpp"
 #include "ACE_Medical_Treatment_Actions.hpp"

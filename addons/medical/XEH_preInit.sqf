@@ -13,3 +13,10 @@ ADDON = true;
 
 GVAR(ammoCache) = createHashMap;
 GVAR(armourCache) = createHashMap;
+
+GVAR(adrenaline) = false;
+
+
+
+/* EGVAR(medical,STATE_MACHINE) call CBA_statemachine_fnc_delete;
+EGVAR(medical,STATE_MACHINE) = (configFile >> "AFL_Medical_StateMachine") call CBA_statemachine_fnc_createFromConfig; */

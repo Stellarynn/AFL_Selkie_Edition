@@ -109,4 +109,33 @@ class ACE_Medical_Treatment_Actions {
     class Reorientation : Carbonate {
         category = "examine";
     };
+
+	/* class PatDown: BasicBandage {
+        category = "examine";
+        icon = "";
+        treatmentLocations = 0;
+        allowedSelections[] = {"All"};
+        allowSelfTreatment = 1;
+        medicRequired = 0;
+        treatmentTime = 5;
+        items[] = {};
+        callbackSuccess = QFUNC(medical_success);
+        consumeItem = 0;
+        litter[] = {};
+    };
+	class UseFirefoam: PatDown {
+		displayName = "Use Firefoam";
+        category = "examine";
+		items[] = {"selkie_fireFoam"};
+        callbackSuccess = QFUNC(removeBurning);
+		treatmentTime = 7;
+        consumeItem = 1;
+		animationCaller = "AinvPknlMstpSlayWrflDnon_medic1";
+        icon = "OPTRE_Weapons\Items\icons\biofoam.paa";
+        litter[] = 
+        {
+            {},
+            {"ACE_MedicalLitter_Biofoam"}
+        };
+    }; */
 };

@@ -21,6 +21,8 @@
 
 [QGVAR(surgicalKitProgressLocal), LINKFUNC(surgicalKitProgressLocal)] call CFUNC(addEventHandler);
 
+//GVAR(wakeupListener) = [QEGVAR(medical,WakeUp), {FUNC(enteredStateAdrenaline)}] call CFUNC(addEventHandler);
+
 // set coag hash
 [] call FUNC(setCoagHash);
 

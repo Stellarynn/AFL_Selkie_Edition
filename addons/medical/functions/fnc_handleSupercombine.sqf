@@ -17,7 +17,7 @@
  * None
  *
  * Example:
- * [player, [[0.5, "Body", 1]], "bullet"] call ace_medical_damage_fnc_woundsHandlerArmorPenetration
+ * [player, [[0.5, "Body", 1]], "bullet"] call afl_medical_fnc_handleSupercombine
  *
  * Public: No
  */
