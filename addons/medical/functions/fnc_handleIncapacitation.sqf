@@ -37,6 +37,5 @@ _bodyPartDamage params ["_headDamage", "_bodyDamage"];
 private _damageThreshold = GET_DAMAGE_THRESHOLD(_unit);
 
 if (((_headDamage > _damageThreshold / 2) || {_bodyDamage > _damageThreshold} || {(_painLevel >= PAIN_UNCONSCIOUS) && {random 1 < ACEGVAR(medical,painUnconsciousChance)}})) then {
-    systemChat "Critical injury";
     [QACEGVAR(medical,CriticalInjury), _unit] call CBA_fnc_localEvent;
 };
