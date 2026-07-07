@@ -32,3 +32,19 @@
 ACE_player call afl_medical_fnc_anemiaStateMachine;
 
 
+ACE_player addEventHandler ["Respawn", {
+	params ["_unit", "_corpse"];
+	_unit call FUNC(resetArmourData);
+}];
+
+[missionNamespace, "ace_arsenal_displayOpened", [ACE_player], {
+	params ["_displayNull", "_toggleSpace", "_unit"];
+	_unit call FUNC(resetArmourData);
+}] call BIS_fnc_addScriptedEventHandler;
+
+[missionNamespace, "arsenalOpened", [ACE_player], {
+	params ["_displayNull", "_toggleSpace", "_unit"];
+	_unit call FUNC(resetArmourData);
+}] call BIS_fnc_addScriptedEventHandler;
+
+

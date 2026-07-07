@@ -83,6 +83,19 @@ class CfgWeapons {
             mass = 2;
         };
     };
+	class selkie_armourPlate: ACE_ItemCore {
+		scope = 2;
+        author = "Stellarynn";
+        model = "\OPTRE_Weapons\items\Biofoam.p3d";
+        picture = "\OPTRE_weapons\items\icons\biofoam.paa";
+        displayName = "Armour Plate Patch";
+        descriptionShort = "Rapid hardening foam used to patch damaged armour";
+        descriptionUse = "Pressurized foam used to rapidly patch damaged composite armour";
+        ACE_isMedicalItem = 1;
+        class ItemInfo: CBA_MiscItem_ItemInfo {
+            mass = 5;
+        };
+	};
 };
 
 #include "CfgFunctions.hpp"

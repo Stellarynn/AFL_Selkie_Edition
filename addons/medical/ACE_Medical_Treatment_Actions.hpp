@@ -110,6 +110,40 @@ class ACE_Medical_Treatment_Actions {
         category = "examine";
     };
 
+	class CheckArmourDamage : CheckHemoglobin {
+		displayName = "Check Armour Damage";
+		displayNameProgress = "Checking Armour Damage";
+        animationMedicProne = "";
+        animationMedicSelfProne = "";
+		allowedSelections[] = {"All"};
+        callbackSuccess = QFUNC(checkArmourDamage);
+        animationPatient = "";
+        animationPatientUnconscious = "AinjPpneMstpSnonWrflDnon_rolltoback";
+        animationPatientUnconsciousExcludeOn[] = {"ainjppnemstpsnonwrfldnon", "kat_recoveryposition"};
+		allowSelfTreatment = 1;
+	};
+
+	class RepairArmourDamage : CheckHemoglobin {
+		displayName = "Patch Armour Damage";
+		displayNameProgress = "Patching Armour Damage";
+        animationMedicProne = "";
+        animationMedicSelfProne = "";
+		items[] = {"selkie_armourPlate"};
+		allowedSelections[] = {"All"};
+        callbackSuccess = QFUNC(repairArmourDamage);
+		treatmentTime = 7;
+        consumeItem = 1;
+        animationPatient = "";
+        animationPatientUnconscious = "AinjPpneMstpSnonWrflDnon_rolltoback";
+        animationPatientUnconsciousExcludeOn[] = {"ainjppnemstpsnonwrfldnon", "kat_recoveryposition"};
+		allowSelfTreatment = 1;
+		litter[] = 
+        {
+            {},
+            {"ACE_MedicalLitter_Biofoam"}
+        };
+	};
+
 	/* class PatDown: BasicBandage {
         category = "examine";
         icon = "";
