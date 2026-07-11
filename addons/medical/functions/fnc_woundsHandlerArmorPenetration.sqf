@@ -79,7 +79,7 @@ params ["_unit", "_allDamages", "_typeOfDamage", "_ammo"];
 private _damageData = _allDamages select 0; // selection specific
 _damageData params ["_engineDamage", "_bodyPart", "_realDamage"];
 
-// Get Armour values (write function for it)
+// Get Armour and Bullet values
 ([_unit, _bodyPart] call FUNC(getArmourData)) params ["_armour", "_passthrough"];
 (_ammo call FUNC(getAmmoData)) params ["_hit", "_caliber", "_typicalSpeed", "_grain"];
 

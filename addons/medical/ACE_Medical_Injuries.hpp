@@ -46,6 +46,7 @@ class ACE_Medical_Injuries {
 		};
 		class AOR_BluePlasma {
 			class woundHandlers: woundHandlers {
+				ADDON = QEFUNC(medical,handleArmourMelting);
 				ACEGVAR(medical_damage,armorPenetration) = QACEFUNC(medical_damage,woundsHandlerArmorPenetration);
 			};
 			thresholds[] = {{20, 10}, {4.5, 2}, {3, 1}, {0, 1}};

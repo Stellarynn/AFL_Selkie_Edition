@@ -109,4 +109,68 @@ class ACE_Medical_Treatment_Actions {
     class Reorientation : Carbonate {
         category = "examine";
     };
+
+	class CheckArmourDamage : CheckHemoglobin {
+		displayName = "Check Armour Damage";
+		displayNameProgress = "Checking Armour Damage";
+        animationMedicProne = "";
+        animationMedicSelfProne = "";
+		allowedSelections[] = {"All"};
+        callbackSuccess = QFUNC(checkArmourDamage);
+		treatmentTime = 2;
+        animationPatient = "";
+        animationPatientUnconscious = "AinjPpneMstpSnonWrflDnon_rolltoback";
+        animationPatientUnconsciousExcludeOn[] = {"ainjppnemstpsnonwrfldnon", "kat_recoveryposition"};
+		allowSelfTreatment = 1;
+	};
+
+	class RepairArmourDamage : CheckHemoglobin {
+		displayName = "Patch Armour Damage";
+		displayNameProgress = "Patching Armour Damage";
+        animationMedicProne = "";
+        animationMedicSelfProne = "";
+		items[] = {"selkie_armourPlate"};
+		allowedSelections[] = {"All"};
+        callbackSuccess = QFUNC(repairArmourDamage);
+		treatmentTime = 5;
+        consumeItem = 1;
+        animationPatient = "";
+        animationPatientUnconscious = "AinjPpneMstpSnonWrflDnon_rolltoback";
+        animationPatientUnconsciousExcludeOn[] = {"ainjppnemstpsnonwrfldnon", "kat_recoveryposition"};
+		allowSelfTreatment = 1;
+		litter[] = 
+        {
+            {},
+            {"ACE_MedicalLitter_Biofoam"}
+        };
+	};
+
+	/* class PatDown: BasicBandage {
+        category = "examine";
+        icon = "";
+        treatmentLocations = 0;
+        allowedSelections[] = {"All"};
+        allowSelfTreatment = 1;
+        medicRequired = 0;
+        treatmentTime = 5;
+        items[] = {};
+        callbackSuccess = QFUNC(medical_success);
+        consumeItem = 0;
+        litter[] = {};
+    };
+	class UseFirefoam: PatDown {
+		displayName = "Use Firefoam";
+        category = "examine";
+		items[] = {"selkie_fireFoam"};
+        callbackSuccess = QFUNC(removeBurning);
+		treatmentTime = 7;
+        consumeItem = 1;
+		animationCaller = "AinvPknlMstpSlayWrflDnon_medic1";
+        icon = "OPTRE_Weapons\Items\icons\biofoam.paa";
+        litter[] = 
+        {
+            {},
+            {"ACE_MedicalLitter_Biofoam"}
+        };
+    }; */
 };

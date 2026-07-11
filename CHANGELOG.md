@@ -7,22 +7,45 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-## [v0.10.5] - 26/05/2025
+## [v0.11.1] - 11/07/2026
+
+### Fixed
+ - SetStatus ace function is now actually being called correctly
+
+## [v0.11.0] - 04/07/2026
+
+### Added
+ - Armour melting system
+
+### Changed
+ - Removed critical damage debug text 
+
+## [v0.10.7] - 26/05/2026
+
+### Added
+ - Adrenaline post-wakeup mechanic
+
+## [v0.10.6] - 26/05/2026
+
+### Added
+ - Keybind to quickly reorient a player you're looking at - [Violets]
+
+## [v0.10.5] - 26/05/2026
 
 ### Added
  - Damage sets for AoR blue plasma, to allow for lower tier burns
 
-## [v0.10.4] - 09/05/2025
+## [v0.10.4] - 09/05/2026
 
 ### Changed
  - Spike wounds damage multiplier turned down from 1.3 to 0.7
 
-## [v0.10.3] - 21/04/2025
+## [v0.10.3] - 21/04/2026
 
 ### Fixed
  - Removed debug text
 
-## [v0.10.2] - 21/04/2025
+## [v0.10.2] - 21/04/2026
 
 ### Added
  - Settings for the control of supercombines
@@ -35,12 +58,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Fixed
  - Changed an EGVAR call to ACEGVAR to get the correct variable
 
-## [v0.10.1] - 18/04/2025
+## [v0.10.1] - 18/04/2026
 
 ### Fixed
  - Incorrect variable macro
 
-## [v0.10.0] - 18/04/2025
+## [v0.10.0] - 18/04/2026
 
 ### Added
  - PROPER Armour Penetration mechanics
@@ -56,18 +79,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
  - Supercombine indirect hit damage increased from 3 to 10
  - Supercombine indirect hit range decreased from 3 to 2
 
-## [v0.9.6] - 07/04/2025
+## [v0.9.6] - 07/04/2026
 
 ### Fixed
  - Log spam fix FOR REAL THIS TIME I THINK
 
-## [v0.9.5] - 31/03/2025
+## [v0.9.5] - 31/03/2026
 
 ### Fixed
  - Log spam fix 
  - Reenabled version checking
 
-## [v0.9.4] - 24/03/2025
+## [v0.9.4] - 24/03/2026
 
 ### Changed
  - Decreased the amount of blamite required for a supercombine from 13 to 10
