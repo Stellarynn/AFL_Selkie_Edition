@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [v0.11.1] - 11/07/2026
+
+### Fixed
+ - SetStatus ace function is now actually being called correctly
+
 ## [v0.11.0] - 04/07/2026
 
 ### Added

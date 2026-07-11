@@ -31,7 +31,7 @@ _unit setVariable [VAR_UNCON, _active, true];
 [_unit, _active] call ACEFUNC(medical_engine,setUnconsciousAnim);
 
 // Handle hiding from AI and talking blocks.
-[_unit, _active] call FUNC(setStatusEffects);
+[_unit, _active] call ace_medical_status_fnc_setStatusEffect;
 
 if (_active) then {
     // Don't bother setting this if not used

@@ -117,6 +117,7 @@ class ACE_Medical_Treatment_Actions {
         animationMedicSelfProne = "";
 		allowedSelections[] = {"All"};
         callbackSuccess = QFUNC(checkArmourDamage);
+		treatmentTime = 2;
         animationPatient = "";
         animationPatientUnconscious = "AinjPpneMstpSnonWrflDnon_rolltoback";
         animationPatientUnconsciousExcludeOn[] = {"ainjppnemstpsnonwrfldnon", "kat_recoveryposition"};
@@ -131,7 +132,7 @@ class ACE_Medical_Treatment_Actions {
 		items[] = {"selkie_armourPlate"};
 		allowedSelections[] = {"All"};
         callbackSuccess = QFUNC(repairArmourDamage);
-		treatmentTime = 7;
+		treatmentTime = 5;
         consumeItem = 1;
         animationPatient = "";
         animationPatientUnconscious = "AinjPpneMstpSnonWrflDnon_rolltoback";
